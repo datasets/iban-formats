@@ -167,86 +167,34 @@
       "resourceName": "iban-lengths",
       "specType": "plot",
       "spec": {
-        "height": 300,
+        "height": 460,
         "marginLeft": 45,
         "x": {
-          "axis": null
-        },
-        "y": {
           "grid": true,
           "label": "Countries and territories"
         },
+        "y": {
+          "label": "IBAN length (characters)"
+        },
         "marks": [
           {
-            "type": "barY",
-            "x": "iban_length",
-            "y": "countries",
+            "type": "barX",
+            "x": "countries",
+            "y": "iban_length",
             "fill": "#111827"
           },
           {
             "type": "text",
-            "staticData": [
-              {
-                "iban_length": 15,
-                "countries": 0,
-                "label": "15"
-              },
-              {
-                "iban_length": 18,
-                "countries": 0,
-                "label": "18"
-              },
-              {
-                "iban_length": 21,
-                "countries": 0,
-                "label": "21"
-              },
-              {
-                "iban_length": 24,
-                "countries": 0,
-                "label": "24"
-              },
-              {
-                "iban_length": 27,
-                "countries": 0,
-                "label": "27"
-              },
-              {
-                "iban_length": 30,
-                "countries": 0,
-                "label": "30"
-              },
-              {
-                "iban_length": 33,
-                "countries": 0,
-                "label": "33"
-              }
-            ],
-            "x": "iban_length",
-            "y": "countries",
-            "text": "label",
-            "dy": 14,
+            "x": "countries",
+            "y": "iban_length",
+            "text": "countries",
+            "dx": 4,
+            "textAnchor": "start",
             "fill": "#111827",
-            "fontSize": 12
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "iban_length": 24,
-                "countries": 0,
-                "label": "IBAN length (characters)"
-              }
-            ],
-            "x": "iban_length",
-            "y": "countries",
-            "text": "label",
-            "dy": 36,
-            "fill": "#4b5563",
-            "fontSize": 12
+            "fontSize": 11
           }
         ],
-        "marginBottom": 60
+        "marginRight": 40
       }
     }
   ]
