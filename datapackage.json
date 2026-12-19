@@ -170,9 +170,7 @@
         "height": 300,
         "marginLeft": 45,
         "x": {
-          "label": "IBAN length (characters)",
-          "tickRotate": -90,
-          "labelAnchor": "center"
+          "axis": null
         },
         "y": {
           "grid": true,
@@ -184,6 +182,68 @@
             "x": "iban_length",
             "y": "countries",
             "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "iban_length": 15,
+                "countries": 0,
+                "label": "15"
+              },
+              {
+                "iban_length": 18,
+                "countries": 0,
+                "label": "18"
+              },
+              {
+                "iban_length": 21,
+                "countries": 0,
+                "label": "21"
+              },
+              {
+                "iban_length": 24,
+                "countries": 0,
+                "label": "24"
+              },
+              {
+                "iban_length": 27,
+                "countries": 0,
+                "label": "27"
+              },
+              {
+                "iban_length": 30,
+                "countries": 0,
+                "label": "30"
+              },
+              {
+                "iban_length": 33,
+                "countries": 0,
+                "label": "33"
+              }
+            ],
+            "x": "iban_length",
+            "y": "countries",
+            "text": "label",
+            "dy": 14,
+            "fill": "#111827",
+            "fontSize": 12
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "iban_length": 24,
+                "countries": 0,
+                "label": "IBAN length (characters)"
+              }
+            ],
+            "x": "iban_length",
+            "y": "countries",
+            "text": "label",
+            "dy": 36,
+            "fill": "#4b5563",
+            "fontSize": 12
           }
         ],
         "marginBottom": 60
