@@ -171,15 +171,7 @@
         "marginLeft": 45,
         "x": {
           "label": "IBAN length (characters)",
-          "ticks": [
-            15,
-            18,
-            21,
-            24,
-            27,
-            30,
-            33
-          ]
+          "ticks": 10
         },
         "y": {
           "grid": true,
@@ -187,10 +179,13 @@
         },
         "marks": [
           {
-            "type": "barY",
+            "type": "rectY",
             "x": "iban_length",
             "y": "countries",
-            "fill": "#111827"
+            "fill": "#111827",
+            "interval": 1,
+            "insetLeft": 1,
+            "insetRight": 1
           }
         ]
       }
