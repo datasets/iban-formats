@@ -170,7 +170,16 @@
         "height": 300,
         "marginLeft": 45,
         "x": {
-          "label": "IBAN length (characters)"
+          "label": "IBAN length (characters)",
+          "ticks": [
+            15,
+            18,
+            21,
+            24,
+            27,
+            30,
+            33
+          ]
         },
         "y": {
           "grid": true,
