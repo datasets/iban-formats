@@ -181,7 +181,7 @@
             "type": "barY",
             "x": "iban_length",
             "y": "countries",
-            "fill": "#1d4ed8"
+            "fill": "#111827"
           }
         ]
       }
