@@ -8,9 +8,11 @@ import collections, csv, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Corrections to schwifty's registry, checked against the EPC SEPA country list and SWIFT's published formats:
 # French Pacific territories inherit France's SEPA flag in schwifty but are outside SEPA; Niger's IBAN spec omits
-# the 2!a at the start of its BBAN (2!a22!n), so the spec would give 24 characters instead of 28.
+# the 2!a at the start of its BBAN (2!a22!n), so the spec would give 24 characters instead of 28; Mayotte uses France's
+# format, but schwifty gives it no branch code or check digits and runs the account number over them.
 NOT_SEPA = {"NC", "PF", "WF", "TF"}
 SPEC_FIX = {"NE": "NE2!n2!a22!n"}
+POSITIONS_FROM = {"YT": "FR"}
 NAME_FIX = {"BA": "Bosnia and Herzegovina", "CG": "Republic of the Congo", "CD": "DR Congo"}
 POS = {"bank_code": "bank_code_position", "branch_code": "branch_code_position", "account_code": "account_number_position",
        "national_checksum_digits": "national_check_digits_position"}
@@ -31,6 +33,8 @@ def main():
         reg[cc]["in_sepa_zone"] = False
     for cc, spec in SPEC_FIX.items():
         reg[cc]["iban_spec"] = spec
+    for cc, parent in POSITIONS_FROM.items():
+        reg[cc]["positions"] = reg[parent]["positions"]
     names = {r["ISO3166-1-Alpha-2"]: r["CLDR display name"] or r["official_name_en"]
              for r in csv.DictReader(open(ROOT / "archive" / "country-codes.csv", encoding="utf-8-sig")) if r["ISO3166-1-Alpha-2"]}
     names.setdefault("XK", "Kosovo")  # user-assigned code, not in ISO 3166-1

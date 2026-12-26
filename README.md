@@ -23,7 +23,7 @@ IBANs run from 15 characters in Norway to 33 in Russia; 27 is the most common le
 
 Format specifications are facts, shared here as public domain. schwifty's files are under the MIT licence; its notice is kept in `archive/schwifty-LICENSE.txt`. Credit SWIFT (IBAN Registry) and schwifty.
 
-Changes made here: schwifty's overwrite file merged into its generated registry as schwifty does, positions turned into 1-based character ranges, and country names added. Two corrections to schwifty: New Caledonia, French Polynesia, Wallis and Futuna and the French Southern Territories are marked outside SEPA (schwifty gives them France's flag), and Niger's IBAN format is given as NE2!n2!a22!n (schwifty omits the two letters).
+Changes made here: schwifty's overwrite file merged into its generated registry as schwifty does, positions turned into 1-based character ranges, and country names added. Three corrections to schwifty: New Caledonia, French Polynesia, Wallis and Futuna and the French Southern Territories are marked outside SEPA (schwifty gives them France's flag), Niger's IBAN format is given as NE2!n2!a22!n (schwifty omits the two letters), and Mayotte has the same bank, branch, account and check-digit positions as France, whose format it uses (schwifty leaves out the branch and check digits).
 
 ## Upkeep
 
